@@ -1,1 +1,1 @@
-const Header = () => <h1>Welcome</h1>;
+const Header = () = className="text-xl font-bold text-blue-600 mb-4">Welcome</h1>; 
